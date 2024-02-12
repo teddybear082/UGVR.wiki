@@ -1,11 +1,12 @@
 # Welcome to the UGVR wiki!
 
+## Instructions for Use
 
 This tool is in active development and not intended for use right now. However, if you are a dev or tester, use the following instructions.
 
 1. Clone this repo or download a zip file of the project by using this link: https://github.com/teddybear082/UGVR/archive/refs/heads/main.zip
 
-2. Copy just the following files from the clone or zip and put them next to the game's .exe in the game's directory like this (using TPS.exe - GDQuest's Third Person Controller demo as an example). Note that you will find the override.cfg file in its own folder.  You need to copy that **individual file** and move it to the exe directory as shown below, **not the folder**:
+2. Copy **just the following files** from the clone or zip and put them next to the game's .exe in the game's directory like this (using TPS.exe - GDQuest's Third Person Controller demo as an example). Note that you will find the override.cfg file in its own folder.  You need to copy that **individual file** and move it to the exe directory as shown below, **not the folder**:
 
 ![image](https://github.com/teddybear082/UGVR/assets/87204721/3f2a5db6-250e-4812-8fb9-25da4552b5c2)
 
@@ -20,3 +21,8 @@ This tool is in active development and not intended for use right now. However, 
 
 7. Keyboard and mouse input emulation is not supported yet so generally games that only support keyboard and mouse input will have no or very little functionality. You can try using your actual keyboard commands for keyboard but still likely to be very problematic in VR.
 
+## Other information
+
+The UGVR project itself will not do anything in the Godot Game Engine editor. The project files are just used for developing the tool.  Right now Godot 4.2 is being used to develop the tool.
+
+This tool works by using the override.cfg to set an autoload script, gd_injector.gd, found in the same directory as the exe file and from there injector.gd loads the required VR elements.  No decompiling of the game is needed and the underlying game's code is only modified at runtime not permanently. To play the game in flat screen mode just move the override.cfg back to its own folder and no VR should trigger.
