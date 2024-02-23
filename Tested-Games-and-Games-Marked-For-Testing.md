@@ -32,11 +32,11 @@
 
 ### Driving Homeicide: https://store.steampowered.com/app/2720210/Driving_Homeicide/ (free demo: https://chimeracoast.itch.io/drivinghomeicide)
 
-* Menu: Works (although displays three versions on main menu screen)
+* Menu: Works (although displays three versions on main menu screen) in DEMO. In MAIN GAME, need to adjust height (put right hand on head and press B/Y button) and then you'll see menu is on the dashboard of the car, otherwise you won't see the menu.  Menu after crash in MAIN GAME is broken but can just select random option which always seems to be continue with gamepad and A, and then you can always bring up menu separately with select keybind (default: left controller B/Y button) and exit game or choose options.
 
-* Controls: Under investigation, but seem to work with base controls, adjust player height when in game to "sit" in car, may need to slightly move real world position to be "in" seat
+* Controls: Works with base controls, adjust player height when in game to "sit" in car, may need to slightly move real world position to be "in" seat.
 
-* Issues: None so far but under investigation; active camera in game may create nausea.
+* Issues: None so far but under investigation; active camera movement in game may create nausea. May need a "freeze camera" option someday. Looks really cool in VR.
 
 ### SpringDash: https://store.steampowered.com/app/2093070/Spring_Dash/
 
@@ -48,7 +48,7 @@
 
 ### Drift: https://store.steampowered.com/app/2159650/Drift/
 
-* ON LIST TO TRY DEMO
+* DEMO INITALLY INJECTS AND SEEMS FINE, ONGOING TESTING.
 
 ### Engine Roar: https://store.steampowered.com/app/2217530/Engine_Roar/
 
