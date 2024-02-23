@@ -150,6 +150,40 @@
 
 * Controls: No real controls here just look at the jungle scene
 
+### Banal: https://gr3yclouds.itch.io/banal
+
+* Marked for testing
+
+### Boom Bayou: https://bokonon-yossarian.itch.io/boom-bayou
+
+* Marked for testing
+
+### Evac3D: https://itch.io/e/19824081/jhyde-published-evac-3d
+
+* Marked for testing
+
+
+### Gleaming Fear: https://darksignal.itch.io/gleaming-fear
+
+* Marked for testing
+
+
+### Knitting Story:https://wesley-h88.itch.io/grandy-the-wise-a-tale-of-knittining
+
+* Marked for testing
+
+
+### Midnight custody: https://eduardscarpato.itch.io/midnight-custody-by-dagon-dev
+
+* Marked for testing
+
+
+### Paul’s Lost Remains: https://nannings.itch.io/pauls-lost-remains
+
+* Marked for testing
+
+
+
 ***
 
 ## Other / Github
