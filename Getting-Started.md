@@ -29,4 +29,4 @@ The UGVR project itself will not do anything in the Godot Game Engine editor. Th
 
 This tool works by using the override.cfg to set an autoload script, gd_injector.gd, found in the same directory as the exe file and from there injector.gd loads the required VR elements.  No decompiling of the game is needed and the underlying game's code is only modified at runtime not permanently. **To play the game in flat screen mode just move the override.cfg back to its own folder or rename it and no VR should trigger.**
 
-**Information on games under testing / monitored for testing is at this wiki page**: https://github.com/teddybear082/UGVR/wiki/Tested-Games----Games-to-Test
+**Information on games under testing / monitored for testing is at this wiki page**: https://github.com/teddybear082/UGVR/wiki/Tested-Games-and-Games-Marked-For-Testing
