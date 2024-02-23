@@ -98,4 +98,81 @@
 
 * NOT RELEASED YET, MONITORING
 
+***
+
 ## Itch.io Games
+
+### Experiment Newman64: https://futureprimitive.itch.io/experiment-newman-64
+
+* Menu: Works (but see issues below)
+
+* Controls: Work fully with base controls (motion controls emulate gamepad, emulate mouse option on, stick turn off, recommend NOT adjusting player height)
+
+* Issues: Menu in game is tiny because it is downsampled in game (will need future placement/scaling option,e.g., put on wrist and upscale) and manual camera picture zoom in/out does not work.
+
+### Fisk: https://fiskthegame.com/downloads/
+
+* Menu: Works fully
+
+* Controls: Works with action remapping (motion controls emulate gamepad, emulate mouse option on, stick turn off, adjust player height) (but see issues below)
+
+* Issues: Needs roomscale movement option to be fully playable, moving around like turning is very awkward right now.
+
+### Buckshot Roulette: https://mikeklubnika.itch.io/buckshot-roulette
+
+* VERY BROKEN, DOES NOT WORK ON MANY FRONTS
+
+### Cubiix Project: https://selkspace.itch.io/cubiix-project/devlog/680985/cubiix-project-alpha-02-01-release
+
+* Menu: Works (but see issues below)
+
+* Controls: Under testing, needs action remapping
+
+* Issues: Menu in game is smaller than optimal; character preview screen does not show character.
+
+### Hypermanic Hypermania https://i-play-kindred.itch.io/hyperhyper-public
+
+* Menu: Works (but see issues below)
+
+* Controls: Work with default controls, recommend NOT remapping player height, NOT using right stick emulates mouse
+
+* Issues: Some menu options are very small, don't work well, to get back to main menu, button for settings is in the way left top of view almost unseeable
+
+### Garage42: https://github.com/todogodotcom/Garage42
+
+* Menu: Does not work, menu appears to be set to trigger popups on screen that do not presently work in VR
+
+* Controls: No real controls here other than menu you just look at the car
+
+### Jungle Demo: https://wrobot.itch.io/jungledemo
+
+* Menu: Works
+
+* Controls: No real controls here just look at the jungle scene
+
+***
+
+## Other / Github
+
+### GDQuest TPS Demo: https://github.com/gdquest-demos/godot-4-3d-third-person-controller/
+
+* Recommend building fresh exe from most recent code as last release is from 2022, rest of info is assuming fresh exe build
+
+* Menu: Works fully
+
+* Controls: Works with default controls (motion controls emulate gamepad, emulate mouse option on, stick turn off, recommend NOT adjusting player height) (but see issues below)
+
+* Issues: Aiming the cannon is not good yet, you can do it with the right thumbstick emulating mouse but it is slow and highly inaccurate, needs more tuning.
+
+### Godot Third Person Shooter Demo: https://github.com/godotengine/tps-demo
+
+* Recommend building fresh exe from most recent code as last release is from 2022, rest of info is assuming fresh exe build
+
+* Menu: Works fully
+
+* Controls: Works with remapping default controls (motion controls emulate gamepad, emulate mouse option on, stick turn off, recommend NOT adjusting player height) (but see issues below); default controls bring up menu with gamepad dpad up, which is annoying, recommend remapping that to "JOYPAD START"
+
+* Issues: Aiming the cannon is not good yet, you can do it with the right thumbstick emulating mouse but it is slow and highly inaccurate, needs more tuning.
+
+
+
