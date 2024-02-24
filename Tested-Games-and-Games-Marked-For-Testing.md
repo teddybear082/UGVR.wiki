@@ -28,7 +28,7 @@
 
 ### Psychopomp: https://store.steampowered.com/app/2771670/Psychopomp/
 
-* NOT TESTED RECENTLY, last time tested did not work, under investigation, may be a "3d in 2d" style game with no real 3d camera parent.
+* LOTS OF ISSUES, injects but controls don't seem to work as expected, may be a "3d in 2d" style game with no real 3d camera parent.
 
 ### Driving Homeicide: https://store.steampowered.com/app/2720210/Driving_Homeicide/ (free demo: https://chimeracoast.itch.io/drivinghomeicide)
 
@@ -48,7 +48,11 @@
 
 ### Drift: https://store.steampowered.com/app/2159650/Drift/
 
-* DEMO INITALLY INJECTS AND SEEMS FINE, ONGOING TESTING.
+* Menu: Works perfectly
+
+* Controls: This game is great because it has button prompts that are adaptive to the custom action map. That said, there are a LOT of controls to map and a perfect mapping will likely take a lot of play time or a veteran player weighing in.  May benefit ultimately from a VR radial menu or similar to trigger some of the actions. Could also benefit from a true roomscale approach to keep player aligned.
+
+* Issues: There is some shader on the main screen used that although it works is distracting because it appears only to work in one eye.  Could benefit from HUD possibly being on an arm to take that shader out of the main view.
 
 ### Engine Roar: https://store.steampowered.com/app/2217530/Engine_Roar/
 
@@ -126,9 +130,9 @@
 
 * Menu: Works (but see issues below)
 
-* Controls: Under testing, needs action remapping
+* Controls: Under testing, needs action remapping, need to play on flat as it seems some functions do not seem to exist.
 
-* Issues: Menu in game is smaller than optimal; character preview screen does not show character.
+* Issues: Menu in game is smaller than optimal.
 
 ### Hypermanic Hypermania https://i-play-kindred.itch.io/hyperhyper-public
 
@@ -156,7 +160,7 @@
 
 ### Boom Bayou: https://bokonon-yossarian.itch.io/boom-bayou
 
-* Marked for testing
+* INJECTS BUT FOR SOME REASON CAN'T START GAME, MAYBE BOUND TO "SHIFT" WITHOUT ACTION BIND?
 
 ### Evac3D: https://itch.io/e/19824081/jhyde-published-evac-3d
 
@@ -170,7 +174,7 @@
 
 ### Knitting Story:https://wesley-h88.itch.io/grandy-the-wise-a-tale-of-knittining
 
-* Marked for testing
+* Works fine, short experience, click options with pointers on screen to advance story.
 
 
 ### Midnight custody: https://eduardscarpato.itch.io/midnight-custody-by-dagon-dev
