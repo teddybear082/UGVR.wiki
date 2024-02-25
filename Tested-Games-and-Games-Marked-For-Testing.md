@@ -6,17 +6,17 @@
 
 * Menu: Works
 
-* Controls: Work with action map remapping (motion controls emulate gamepad, emulate mouse option on, stick turn off, adjust player height when in game; make sure to turn off pointers immediately after entering game)
+* Controls: Work with action map remapping (motion controls emulate gamepad, emulate mouse option on, stick turn off, roomscale on; make sure to turn off pointers immediately after entering game)
 
-* Issues: Needs roomscale movement option and more refining around use of arm in game to be fully playable
+* Issues: Roomscale movement works well but unfortunately getting crashes when switching scenes after entering roomscale body.  Something with the scene loading / unloading seems complicated.
 
 ### Road to Vostok Demo: https://store.steampowered.com/app/1963610/Road_to_Vostok/
 
 * Menu: Works (but see issues below)
 
-* Controls: Work with action map remapping (motion controls emulate gamepad, emulate mouse option on, stick turn off, adjust player height when in game; make sure to turn off pointers immediately after entering game) (but see issues below)
+* Controls: Work with action map remapping (motion controls emulate gamepad, emulate mouse option on, stick turn off, adjust player height when in game; roomscale option on; make sure to turn off pointers immediately after entering game) (but see issues below)
 
-* Issues: Needs roomscale movement option, more refining around use of gun in game and probably creative options like VR radial menu or similar to create more pushable buttons to be fully playable; in-game menus are blurry for some reason (shader?)
+* Issues: Roomscale option works well, but more refining around use of gun in game and probably creative options like VR radial menu or similar to create more pushable buttons to be fully playable; in-game menus are blurry for some reason (shader?)
 
 ### Live at Strummer's Pond: https://store.steampowered.com/app/1806910/Live_at_Strummers_Pond/
 
@@ -52,7 +52,7 @@
 
 * Controls: This game is great because it has button prompts that are adaptive to the custom action map. That said, there are a LOT of controls to map and a perfect mapping will likely take a lot of play time or a veteran player weighing in.  May benefit ultimately from a VR radial menu or similar to trigger some of the actions. Could also benefit from a true roomscale approach to keep player aligned.
 
-* Issues: There is some shader on the main screen used that although it works is distracting because it appears only to work in one eye.  Could benefit from HUD possibly being on an arm to take that shader out of the main view.
+* Issues: There is some shader on the main screen used that although it works is distracting because it appears only to work in one eye.  Could benefit from HUD possibly being on an arm to take that shader out of the main view.  Roomscale movement option presently broken (character is above and upside down player? Maybe something with gravity or need better repositioning, under investigation because with roomscale this game would be pretty perfect in VR).
 
 ### Engine Roar: https://store.steampowered.com/app/2217530/Engine_Roar/
 
@@ -86,7 +86,7 @@
 
 ### Modulor: https://store.steampowered.com/app/2529710/Modulor/
 
-* ON LIST TO TRY DEMO
+* GAME CRASHES FOR SOME REASON, NOT SURE WHY
 
 ### Night of the Slayors: https://store.steampowered.com/app/2549040/Night_of_the_Slayers/
 
