@@ -110,6 +110,10 @@
 
 * NOT RELEASED YET, MONITORING
 
+### The Void Project: https://store.steampowered.com/app/2681270/The_Void_Project/
+
+* NOT RELEASED YET, MONITORING
+
 ***
 
 ## Itch.io Games
