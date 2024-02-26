@@ -8,7 +8,7 @@
 
 * Controls: Work with action map remapping (motion controls emulate gamepad, emulate mouse option on, stick turn off, roomscale on; make sure to turn off pointers immediately after entering game)
 
-* Issues: Roomscale movement works well but unfortunately getting crashes when switching scenes after entering roomscale body.  Something with the scene loading / unloading seems complicated.
+* Issues: Roomscale movement works really well but unfortunately getting crashes when switching scenes after entering roomscale body.  Something with the scene loading / unloading seems complicated.
 
 ### Road to Vostok Demo: https://store.steampowered.com/app/1963610/Road_to_Vostok/
 
