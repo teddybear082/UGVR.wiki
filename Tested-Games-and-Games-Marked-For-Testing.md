@@ -200,7 +200,11 @@
 
 ### Sandfire: https://kmitt.itch.io/sandfire-demo-2024
 
-* Marked for testing
+* Menu: Works perfectly
+
+* Controls: Seems to work perfectly; game is made with gamepad support.
+
+* Issues: None with limited testing so far.  Great use case for VR injector.
 
 ***
 
