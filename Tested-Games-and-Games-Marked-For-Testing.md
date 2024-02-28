@@ -2,13 +2,13 @@
 
 ## Steam Games
 
-### True Abstraction Rewind: https://store.steampowered.com/app/2463360/True_Abstraction_Rewind/
+### True Abstraction Rewind Demo: https://store.steampowered.com/app/2463360/True_Abstraction_Rewind/
 
 * Menu: Works
 
-* Controls: Work with action map remapping (motion controls emulate gamepad, emulate mouse option on, stick turn off, roomscale on; make sure to turn off pointers immediately after entering game)
+* Controls: Work with action map remapping (motion controls emulate gamepad, emulate mouse option on, stick turn off, roomscale on; make sure to turn off pointers immediately after entering game). Need to reload controls after each level by holding left hand up over head and pressing B/Y button as it appears game tries to impose its original action map each time a map loads.
 
-* Issues: Roomscale movement works really well but unfortunately getting crashes when switching scenes after entering roomscale body.  Something with the scene loading / unloading seems complicated.
+* Issues: Was having crashing every time scene switched after entering roomscale mode but this appears to be fixed after newest code. Will continue to test.
 
 ### Road to Vostok Demo: https://store.steampowered.com/app/1963610/Road_to_Vostok/
 
@@ -16,7 +16,7 @@
 
 * Controls: Work with action map remapping (motion controls emulate gamepad, emulate mouse option on, stick turn off, adjust player height when in game; roomscale option on; make sure to turn off pointers immediately after entering game) (but see issues below)
 
-* Issues: Roomscale option works well, but more refining around use of gun in game and probably creative options like VR radial menu or similar to create more pushable buttons to be fully playable; in-game menus are blurry for some reason (shader?)
+* Issues: Roomscale option works well, but needs height adjustment (gun comes out of forehead in roomscale mode) and more refining around use of gun in game and probably creative options like VR radial menu or similar to create more pushable buttons to be fully playable; in-game menus are blurry for some reason (shader?)
 
 ### Live at Strummer's Pond: https://store.steampowered.com/app/1806910/Live_at_Strummers_Pond/
 
