@@ -14,9 +14,9 @@
 
 * Menu: Works (but see issues below)
 
-* Controls: Work with action map remapping (motion controls emulate gamepad, emulate mouse option on, stick turn off, adjust player height when in game; roomscale option on; make sure to turn off pointers immediately after entering game) (but see issues below)
+* Controls: Works with action map remapping (motion controls emulate gamepad, emulate mouse option on, stick turn off, adjust player height when in game; roomscale option on; attempt_to_use_camera_to_adjust_roomscale_height on, roomscale_height_adjustment = 0.15; make sure to turn off pointers immediately after entering game)
 
-* Issues: Roomscale option works well, but needs height adjustment (gun comes out of forehead in roomscale mode) and more refining around use of gun in game and probably creative options like VR radial menu or similar to create more pushable buttons to be fully playable; in-game menus are blurry for some reason (shader?)
+* Issues: Could use creative options like VR radial menu or similar to create more pushable buttons to be fully playable; in-game menus are blurry for some reason (shader?)
 
 ### Live at Strummer's Pond: https://store.steampowered.com/app/1806910/Live_at_Strummers_Pond/
 
@@ -32,7 +32,7 @@
 
 ### Driving Homeicide: https://store.steampowered.com/app/2720210/Driving_Homeicide/ (free demo: https://chimeracoast.itch.io/drivinghomeicide)
 
-* Menu: Works (although displays three versions on main menu screen) in DEMO. In MAIN GAME, need to adjust height (put right hand on head and press B/Y button) and then you'll see menu is on the dashboard of the car, otherwise you won't see the menu.  Menu after crash in MAIN GAME is broken but can just select random option which always seems to be continue with gamepad and A, and then you can always bring up menu separately with select keybind (default: left controller B/Y button) and exit game or choose options.
+* Menu: Works (although displays three versions on main menu screen) in DEMO. In MAIN GAME, need to adjust height (put right hand on head and press B/Y button) and then you'll see menu is on the dashboard of the car, otherwise you won't see the menu.  Menu after crash in MAIN GAME is blurry, you have to walk around in roomscale to face the dash of the car again to see the menu clearly and select the option to continue or replay.
 
 * Controls: Works with base controls, adjust player height when in game to "sit" in car, may need to slightly move real world position to be "in" seat.
 
@@ -48,11 +48,11 @@
 
 ### Drift: https://store.steampowered.com/app/2159650/Drift/
 
-* Menu: Works perfectly
+* Menu: Works perfectly.
 
-* Controls: This game is great because it has button prompts that are adaptive to the custom action map. That said, there are a LOT of controls to map and a perfect mapping will likely take a lot of play time or a veteran player weighing in.  May benefit ultimately from a VR radial menu or similar to trigger some of the actions. Could also benefit from a true roomscale approach to keep player aligned.
+* Controls: This game is great because it has button prompts that are adaptive to the custom action map. That said, there are a LOT of controls to map and a perfect mapping will likely take a lot of play time or a veteran player weighing in.  May benefit ultimately from a VR radial menu or similar to trigger some of the actions. Use roomscale movement, use reverse roomscale, no height adjustment, do not attempt to use camera to adjust roomscale, snap turn is fine, do not use stick emulate mouse.
 
-* Issues: There is some shader on the main screen used that although it works is distracting because it appears only to work in one eye.  Could benefit from HUD possibly being on an arm to take that shader out of the main view.  Roomscale movement option presently broken (character is above and upside down player? Maybe something with gravity or need better repositioning, under investigation because with roomscale this game would be pretty perfect in VR).
+* Issues: There is some shader on the main screen used that although it works is distracting because it appears only to work in one eye.  Could benefit from HUD possibly being on an arm to take that shader out of the main view.
 
 ### Engine Roar: https://store.steampowered.com/app/2217530/Engine_Roar/
 
@@ -130,9 +130,9 @@
 
 * Menu: Works fully
 
-* Controls: Works with action remapping (motion controls emulate gamepad, emulate mouse option on, stick turn off, adjust player height) (but see issues below)
+* Controls: Works with action remapping (motion controls emulate gamepad, emulate mouse option on, stick turn off, adjust player height, roomscale movement on) (but see issues below)
 
-* Issues: Needs roomscale movement option to be fully playable, moving around like turning is very awkward right now.
+* Issues: Need to play more but this seems to work very well, there's a bit of odd jitter I need to sort out.
 
 ### Buckshot Roulette: https://mikeklubnika.itch.io/buckshot-roulette
 
@@ -172,7 +172,7 @@
 
 ### Boom Bayou: https://bokonon-yossarian.itch.io/boom-bayou
 
-* INJECTS BUT FOR SOME REASON CAN'T START GAME, MAYBE BOUND TO "SHIFT" WITHOUT ACTION BIND?
+* INJECTS BUT FOR SOME REASON CAN'T START GAME, MAYBE BOUND TO "SPACE" WITHOUT ACTION BIND?
 
 ### Evac3D: https://itch.io/e/19824081/jhyde-published-evac-3d
 
@@ -197,6 +197,7 @@
 ### Paul’s Lost Remains: https://nannings.itch.io/pauls-lost-remains
 
 * Marked for testing
+
 
 ### Sandfire: https://kmitt.itch.io/sandfire-demo-2024
 
