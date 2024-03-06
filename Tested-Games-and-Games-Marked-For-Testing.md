@@ -14,9 +14,9 @@
 
 * Menu: Works (but see issues below)
 
-* Controls: Works with action map remapping (motion controls emulate gamepad, emulate mouse option on, stick turn off, adjust player height when in game; roomscale option on; attempt_to_use_camera_to_adjust_roomscale_height on, roomscale_height_adjustment = 0.15; make sure to turn off pointers immediately after entering game)
+* Controls: Works with action map remapping (motion controls emulate gamepad, emulate mouse option on, stick turn off, adjust player height when in game; roomscale option on; attempt_to_use_camera_to_adjust_roomscale_height on, roomscale_height_adjustment = 0.15; make sure to turn off pointers immediately after entering game).  Additional actions that will not fit on game pad can be placed on hand radial menu.
 
-* Issues: Could use creative options like VR radial menu or similar to create more pushable buttons to be fully playable; in-game menus are blurry for some reason (shader?)
+* Issues: Aiming weapons is not precise without mouse movement and no cursor; may have to adjust sensitivity of emulated mouse with right thumb stick or await when if ever gun object will follow controller.
 
 ### Live at Strummer's Pond: https://store.steampowered.com/app/1806910/Live_at_Strummers_Pond/
 
@@ -24,7 +24,7 @@
 
 * Controls: Work fully with base controls (motion controls emulate gamepad, emulate mouse option on, stick turn off, recommend NOT adjusting player height)
 
-* Issues: Menu in game is very tiny because it is downsampled in game (will need future placement/scaling option,e.g., put on wrist and upscale), and displays pink when not in menu because of broken pixelation shader.
+* Issues: Menu in game is very tiny because it is downsampled in game (will need future placement/scaling option, e.g., put on wrist and upscale), and displays pink when not in menu because of broken pixelation shader.
 
 ### Psychopomp: https://store.steampowered.com/app/2771670/Psychopomp/
 
@@ -50,9 +50,9 @@
 
 * Menu: Works perfectly.
 
-* Controls: This game is great because it has button prompts that are adaptive to the custom action map. That said, there are a LOT of controls to map and a perfect mapping will likely take a lot of play time or a veteran player weighing in.  May benefit ultimately from a VR radial menu or similar to trigger some of the actions. Use roomscale movement, use reverse roomscale, no height adjustment, do not attempt to use camera to adjust roomscale, snap turn is fine, do not use stick emulate mouse.
+* Controls: This game is great because it has button prompts that are adaptive to the custom action map. That said, there are a LOT of controls to map and a perfect mapping will likely take a lot of play time or a veteran player weighing in.  Can use radial menu to trigger some of the actions to make controls more comfortable. Use roomscale movement, use reverse roomscale, no height adjustment, do not attempt to use camera to adjust roomscale, snap turn is fine, do not use stick emulate mouse.
 
-* Issues: There is some shader on the main screen used that although it works is distracting because it appears only to work in one eye.  Could benefit from HUD possibly being on an arm to take that shader out of the main view.
+* Issues: There is a sky shader that uses math based on the camera position that is distracting because it appears only to work in one eye and moves with the player's head.  Could benefit from HUD possibly being on an arm to see if that takes that shader out of the main view.
 
 ### Engine Roar: https://store.steampowered.com/app/2217530/Engine_Roar/
 
@@ -132,7 +132,7 @@
 
 * Controls: Works with action remapping (motion controls emulate gamepad, emulate mouse option on, stick turn off, adjust player height, roomscale movement on) (but see issues below)
 
-* Issues: Need to play more but this seems to work very well, there's a bit of odd jitter I need to sort out.
+* Issues: Need to play more but this seems to work well, but regular jitter caused by assets loading/unloading in the base game are more jarring in VR.
 
 ### Buckshot Roulette: https://mikeklubnika.itch.io/buckshot-roulette
 
@@ -184,7 +184,7 @@
 * Marked for testing
 
 
-### Knitting Story:https://wesley-h88.itch.io/grandy-the-wise-a-tale-of-knittining
+### Knitting Story: https://wesley-h88.itch.io/grandy-the-wise-a-tale-of-knittining
 
 * Works fine, short experience, click options with pointers on screen to advance story.
 
@@ -205,7 +205,7 @@
 
 * Controls: Seems to work perfectly; game is made with gamepad support.
 
-* Issues: None with limited testing so far.  Great use case for VR injector.
+* Issues: None with limited testing so far.  Great use case for VR injector.  Someday would benefit from HUD being on arm to take it out of the main view.
 
 ***
 
