@@ -24,7 +24,7 @@
 
 * Controls: Work fully with base controls (motion controls emulate gamepad, emulate mouse option on, stick turn off, recommend NOT adjusting player height)
 
-* Issues: Menu in game is very tiny because it is downsampled in game (will need future placement/scaling option, e.g., put on wrist and upscale), and displays pink when not in menu because of broken pixelation shader.
+* Issues: Menu in game displays pink when not in menu because of broken pixelation shader.  Works really well moving to wrist so it's out of player view, and rescaling viewport resolution makes menu perfect.
 
 ### Psychopomp: https://store.steampowered.com/app/2771670/Psychopomp/
 
@@ -213,7 +213,7 @@
 
 * Controls: Seems to work perfectly; game is made with gamepad support.
 
-* Issues: None with limited testing so far.  Great use case for VR injector.  Someday would benefit from HUD being on arm to take it out of the main view.
+* Issues: None with limited testing so far.  Great use case for VR injector.  Works well with menu on wrist.
 
 ***
 
