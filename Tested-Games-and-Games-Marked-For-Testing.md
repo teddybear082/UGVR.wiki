@@ -114,6 +114,14 @@
 
 * NOT RELEASED YET, MONITORING
 
+### Engraving: https://store.steampowered.com/app/2616650/Engraving/
+
+* NOT RELEASED YET, MONITORING
+
+### Exhibition of Speed - no store page yet, twitter: https://x.com/exhspd
+
+* NOT RELEASED YET, MONITORING
+
 ***
 
 ## Itch.io Games
