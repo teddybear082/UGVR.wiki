@@ -215,6 +215,15 @@
 
 * Issues: None with limited testing so far.  Great use case for VR injector.  Works well with menu on wrist.
 
+### Movement/Parkour Demo: https://jonathanfasth.itch.io/movement-demo
+
+* Menu: Works perfectly on wrist option.
+
+* Controls: Seem to work perfectly so far with action map rebinding + stick emulate mouse option + roomscale.
+
+* Issues: None with limited testing so far. Get password for download from Godot discord: https://discord.com/channels/212250894228652034/1198303097592754206/1216826943882657965 (if you're already a member of the Godot Engine discord)
+
+
 ***
 
 ## Other / Github
