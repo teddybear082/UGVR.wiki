@@ -39,7 +39,7 @@ The motion controls will then emulate these gamepad controls or in theory you sh
 * "Joypad DpadUp"
 * "Joypad DpadDown"
 * "Joypad DpadLeft"
-* "Joypad DpadRight
+* "Joypad DpadRight"
 
 **You can assign the trigger inputs as follows:**
 
