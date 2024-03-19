@@ -57,7 +57,7 @@
 
 ### Sins Ov Cigar: https://store.steampowered.com/app/2626410/Sins_OV_Cigar/
 
-* MARKED FOR TESTING
+* NOT GODOT 4
 
 ### Engine Roar: https://store.steampowered.com/app/2217530/Engine_Roar/
 
