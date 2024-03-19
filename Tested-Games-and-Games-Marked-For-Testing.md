@@ -264,5 +264,21 @@
 
 * Issues: Aiming the cannon is not good yet, you can do it with the right thumbstick emulating mouse but it is slow and highly inaccurate, needs more tuning.
 
+### Cogito: https://github.com/Phazorknight/Cogito
+
+* Menu: Works fully
+
+* Controls: Works with remapping default controls (motion controls emulate gamepad, emulate mouse option on, stick turn off, not using camera adjust height, worldscale to 0.50.
+
+* Issues: For some reason when crouching, VR camera does not lower. Needs more investigation of source code. Gun does not work that well even with 3D cursor.
+
+### Godot Open Adventure Template (GOAT): https://github.com/miskatonicstudio/goat
+
+* Menu: Works with issues.
+
+* Controls: Various issues; right now trying to grab and carry an item causes an error in VR.
+
+* Issues: Overall, janky experience in VR, needs more investigation.
+
 
 
