@@ -55,6 +55,10 @@
 
 * Issues: There is a sky shader that uses math based on the camera position that is distracting because it appears only to work in one eye and moves with the player's head.  Could benefit from HUD possibly being on an arm to see if that takes that shader out of the main view.
 
+### Sins Ov Cigar: https://store.steampowered.com/app/2626410/Sins_OV_Cigar/
+
+* MARKED FOR TESTING
+
 ### Engine Roar: https://store.steampowered.com/app/2217530/Engine_Roar/
 
 * NOT RELEASED YET, MONITORING
@@ -228,6 +232,13 @@
 
 * Issues: None with limited testing so far. Get password for download from Godot discord: https://discord.com/channels/212250894228652034/1198303097592754206/1216826943882657965 (if you're already a member of the Godot Engine discord)
 
+### Damage Report: https://charlie-wagner.itch.io/damage-report
+
+* MARKED FOR TESTING
+
+### Silent Abyss: https://thenamelessdev.itch.io/silent-abyss
+
+* MARKED FOR TESTING
 
 ***
 
