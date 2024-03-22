@@ -1,8 +1,8 @@
 # Welcome to the UGVR wiki!
 
-## Instructions for Use
+## Instructions for Use As a Player
 
-This tool is in active development and not intended for use right now. However, if you are a dev or tester, use the following instructions.
+This tool is in active development and not intended for use right now. However, if you are a tester, use the following instructions.  If you are a dev interesting in testing the tool inside your Godot Project and not with your completed .exe, see the in-development documentation page here: https://github.com/teddybear082/UGVR/wiki/Using-UGVR-As-a-Dev-Tool
 
 1. Clone this repo or download a zip file of the project by using this link: https://github.com/teddybear082/UGVR/archive/refs/heads/main.zip
 
