@@ -78,6 +78,6 @@ Right stick up:
 
 Right stick down:
 
-* ["Joypad RightStickY", -1.0]
+* ["Joypad RightStickY", 1.0]
 
 
