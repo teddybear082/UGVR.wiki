@@ -41,7 +41,11 @@
 
 ### SpringDash: https://store.steampowered.com/app/2093070/Spring_Dash/
 
-* NOT RELEASED YET, MONITORING
+* Menu: Works (although displays three versions on main menu screen). Need to use "exclusive fullscreen" mode to have menu work otherwise pointer coordinates are off for some reason.
+
+* Controls: Works with remapped controls, no VR turning, stick emulates mouse, roomscale mode on, reverse player direction option on.
+
+* Issues: Annoying "ghost" view of UI at top of screen, under investigation as to why this is.
 
 ### Volunteers: https://store.steampowered.com/app/2109070/Volunteers/
 
