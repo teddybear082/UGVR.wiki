@@ -147,7 +147,7 @@
 
 * NOT RELEASED YET, MONITORING
 
-### Turbo Champ
+### Turbo Champ: https://store.steampowered.com/app/2658140/Turbo_Champ/
 
 * Menu: Works as long as you set full screen mode in game settings first before opening the game in VR mode; however game uses some sort of shifting 2D camera that does not work well in VR so you can't really see the secondary menu screens in the tree. May need to think about rescaling menu and see if that helps show the other screens.
 
@@ -155,6 +155,10 @@
 
 * Issues: Need to use manual setting of camera to display in world, otherwise game displays on 2d screen in VR once you start race.
 
+
+### Grave Gunner: https://store.steampowered.com/app/2701900/Grave_Gunner/
+
+* NOT RELEASED YET, MONITORING
 
 ***
 
