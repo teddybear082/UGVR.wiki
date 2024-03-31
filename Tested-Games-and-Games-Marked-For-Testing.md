@@ -16,8 +16,7 @@
 
 * Controls: Works with action map remapping (motion controls emulate gamepad, emulate mouse option on, stick turn off, adjust player height when in game; roomscale option on; attempt_to_use_camera_to_adjust_roomscale_height on, roomscale_height_adjustment = 0.15; make sure to turn off pointers immediately after entering game).  Additional actions that will not fit on game pad can be placed on hand radial menu.
 
-* Issues: Aiming weapons is not as precise as ideal, but using roomscale cursor3d and long range cursor3d options, reasonably possible to shoot enemies. 
- May have to adjust sensitivity of emulated mouse with right thumb stick or distance of cursors for most ease of use.
+* Issues: Aiming weapons is not as precise as ideal, but using roomscale cursor3d and long range cursor3d options, reasonably possible to shoot enemies. Works very well though with experimental weapon reparenting code.  For demo v2 can’t seem to trigger swimming and need to figure out how to “use” items.
 
 ### Live at Strummer's Pond: https://store.steampowered.com/app/1806910/Live_at_Strummers_Pond/
 
