@@ -107,6 +107,14 @@
 
 * Demo available at: https://walaber-ent.itch.io/parking-garage-rally-circuit (works fully with default controls, though menu is tiny)
 
+* For steam playtest:
+
+* Menu: Works (with rescaling)
+
+* Controls: Works with base controls
+
+* Issues: Need to use manual setting of camera to display in world, otherwise game displays on 2d screen in VR once you start race.  There is a very aggressive "wobbly" shader though that makes the game basically unplayable in VR unless you have an iron stomach, otherwise game would work fine.
+
 ### Full Scale Invasion: https://store.steampowered.com/app/2749940/FullScale_Invasion/
 
 * NOT RELEASED YET, MONITORING
@@ -138,6 +146,15 @@
 ### Keep it Running: https://store.steampowered.com/app/2863530/Keep_It_Running/
 
 * NOT RELEASED YET, MONITORING
+
+### Turbo Champ
+
+* Menu: Works as long as you set full screen mode in game settings first before opening the game in VR mode; however game uses some sort of shifting 2D camera that does not work well in VR so you can't really see the secondary menu screens in the tree. May need to think about rescaling menu and see if that helps show the other screens.
+
+* Controls: Works with base controls
+
+* Issues: Need to use manual setting of camera to display in world, otherwise game displays on 2d screen in VR once you start race.
+
 
 ***
 
@@ -242,7 +259,7 @@
 
 ### Damage Report: https://charlie-wagner.itch.io/damage-report
 
-* MARKED FOR TESTING
+* Game works fine but is somewhat monochome because sepia shader used in base game does not work in VR.
 
 ### Silent Abyss: https://thenamelessdev.itch.io/silent-abyss
 
@@ -287,6 +304,7 @@
 * Controls: Various issues; right now trying to grab and carry an item causes an error in VR.
 
 * Issues: Overall, janky experience in VR, needs more investigation.
+
 
 
 
